@@ -6,8 +6,8 @@
 **Projects done:** 25  
 **Projects remaining:** 75
 
-**Days left:** 57  
-**Required pace:** 0.76 days / project
+**Days left:** 56  
+**Required pace:** 0.75 days / project
 <!-- STATS_END -->
 
 ## 🎥 Project Demo Videos
